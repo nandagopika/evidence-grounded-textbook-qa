@@ -1,0 +1,747 @@
+{
+  "dataset_name": "synthetic_sample_cloud_computing",
+  "dataset_type": "synthetic_sample",
+  "textbook": "sample_cloud_computing.pdf",
+  "description": "SYNTHETIC questions for the SYNTHETIC sample textbook. For software testing only - not a research benchmark. gold_pages are 1-based PDF page indices. Telugu questions need native-speaker review.",
+  "questions": [
+    {
+      "id": "q01",
+      "language": "en",
+      "question": "What is cloud computing?",
+      "answerable": true,
+      "reference_answer": "Cloud computing is a model that gives users convenient, on-demand network access to a shared pool of configurable computing resources that can be provisioned and released rapidly with minimal management effort.",
+      "key_points": [
+        "on-demand network access",
+        "shared pool of configurable computing resources",
+        "minimal management effort"
+      ],
+      "gold_pages": [
+        3
+      ],
+      "category": "definition"
+    },
+    {
+      "id": "q02",
+      "language": "en",
+      "question": "Which company launched Amazon S3 and Amazon EC2, and in which year?",
+      "answerable": true,
+      "reference_answer": "Amazon Web Services launched Amazon S3 and Amazon EC2 in 2006.",
+      "key_points": [
+        "Amazon Web Services",
+        "2006"
+      ],
+      "gold_pages": [
+        3
+      ],
+      "category": "fact"
+    },
+    {
+      "id": "q03",
+      "language": "en",
+      "question": "What are the five essential characteristics of cloud computing?",
+      "answerable": true,
+      "reference_answer": "The five essential characteristics are on-demand self-service, broad network access, resource pooling, rapid elasticity and measured service.",
+      "key_points": [
+        "on-demand self-service",
+        "broad network access",
+        "resource pooling",
+        "rapid elasticity",
+        "measured service"
+      ],
+      "gold_pages": [
+        4
+      ],
+      "category": "list"
+    },
+    {
+      "id": "q04",
+      "language": "en",
+      "question": "What is meant by resource pooling in cloud computing?",
+      "answerable": true,
+      "reference_answer": "Resource pooling means the provider's resources serve multiple consumers using a multi-tenant model, with resources dynamically assigned and reassigned according to demand.",
+      "key_points": [
+        "multi-tenant model",
+        "multiple consumers",
+        "dynamically assigned"
+      ],
+      "gold_pages": [
+        4
+      ],
+      "category": "definition"
+    },
+    {
+      "id": "q05",
+      "language": "en",
+      "question": "What is Infrastructure as a Service (IaaS)?",
+      "answerable": true,
+      "reference_answer": "In IaaS the provider supplies virtualized compute, storage and networking, and the consumer manages the operating system, middleware, runtime and applications.",
+      "key_points": [
+        "provider supplies virtualized compute, storage and networking",
+        "consumer manages the operating system"
+      ],
+      "gold_pages": [
+        5
+      ],
+      "category": "definition"
+    },
+    {
+      "id": "q06",
+      "language": "en",
+      "question": "What is the difference between IaaS, PaaS and SaaS?",
+      "answerable": true,
+      "reference_answer": "IaaS provides infrastructure, PaaS provides a platform for deploying code, and SaaS delivers complete applications.",
+      "key_points": [
+        "IaaS provides infrastructure",
+        "PaaS provides a platform for deploying code",
+        "SaaS delivers complete applications"
+      ],
+      "gold_pages": [
+        5,
+        6
+      ],
+      "category": "comparison"
+    },
+    {
+      "id": "q07",
+      "language": "en",
+      "question": "Give examples of Software as a Service.",
+      "answerable": true,
+      "reference_answer": "Examples of SaaS include Gmail, Salesforce and Microsoft 365.",
+      "key_points": [
+        "Gmail",
+        "Salesforce",
+        "Microsoft 365"
+      ],
+      "gold_pages": [
+        6
+      ],
+      "category": "list"
+    },
+    {
+      "id": "q08",
+      "language": "en",
+      "question": "What is a public cloud?",
+      "answerable": true,
+      "reference_answer": "A public cloud is owned and operated by a cloud provider and its resources are shared among many tenants.",
+      "key_points": [
+        "owned and operated by a cloud provider",
+        "shared among many tenants"
+      ],
+      "gold_pages": [
+        7
+      ],
+      "category": "definition"
+    },
+    {
+      "id": "q09",
+      "language": "en",
+      "question": "What is a hybrid cloud?",
+      "answerable": true,
+      "reference_answer": "A hybrid cloud is a composition of two or more distinct cloud infrastructures bound together by technology that enables data and application portability.",
+      "key_points": [
+        "two or more distinct cloud infrastructures",
+        "data and application portability"
+      ],
+      "gold_pages": [
+        7
+      ],
+      "category": "definition"
+    },
+    {
+      "id": "q10",
+      "language": "en",
+      "question": "What is cloud bursting?",
+      "answerable": true,
+      "reference_answer": "In cloud bursting an application normally runs in a private cloud and overflows into a public cloud when demand peaks.",
+      "key_points": [
+        "runs in a private cloud",
+        "overflows into a public cloud",
+        "demand peaks"
+      ],
+      "gold_pages": [
+        7
+      ],
+      "category": "definition"
+    },
+    {
+      "id": "q11",
+      "language": "en",
+      "question": "What is a community cloud?",
+      "answerable": true,
+      "reference_answer": "A community cloud is shared by several organizations that have common concerns.",
+      "key_points": [
+        "shared by several organizations",
+        "common concerns"
+      ],
+      "gold_pages": [
+        7
+      ],
+      "category": "definition"
+    },
+    {
+      "id": "q12",
+      "language": "en",
+      "question": "What is a hypervisor?",
+      "answerable": true,
+      "reference_answer": "A hypervisor is the software layer that creates and runs virtual machines and allocates CPU time, memory and I/O devices to each VM.",
+      "key_points": [
+        "software layer that creates and runs virtual machines",
+        "allocates CPU time, memory and I/O devices"
+      ],
+      "gold_pages": [
+        8
+      ],
+      "category": "definition"
+    },
+    {
+      "id": "q13",
+      "language": "en",
+      "question": "What is the difference between Type 1 and Type 2 hypervisors?",
+      "answerable": true,
+      "reference_answer": "A Type 1 (bare-metal) hypervisor runs directly on the host hardware, while a Type 2 (hosted) hypervisor runs as an application on a host operating system.",
+      "key_points": [
+        "Type 1 runs directly on the host hardware",
+        "bare-metal",
+        "Type 2 runs as an application on a host operating system"
+      ],
+      "gold_pages": [
+        8
+      ],
+      "category": "comparison"
+    },
+    {
+      "id": "q14",
+      "language": "en",
+      "question": "What is live migration of a virtual machine?",
+      "answerable": true,
+      "reference_answer": "Live migration moves a running virtual machine from one physical host to another with little or no downtime.",
+      "key_points": [
+        "moves a running virtual machine from one physical host to another",
+        "little or no downtime"
+      ],
+      "gold_pages": [
+        9
+      ],
+      "category": "definition"
+    },
+    {
+      "id": "q15",
+      "language": "en",
+      "question": "How do containers differ from virtual machines?",
+      "answerable": true,
+      "reference_answer": "Containers share the host kernel and are lightweight, while virtual machines provide stronger isolation and can run different operating systems.",
+      "key_points": [
+        "containers share the host kernel",
+        "containers are lightweight",
+        "virtual machines provide stronger isolation"
+      ],
+      "gold_pages": [
+        10
+      ],
+      "category": "comparison"
+    },
+    {
+      "id": "q16",
+      "language": "en",
+      "question": "What is Kubernetes used for?",
+      "answerable": true,
+      "reference_answer": "Kubernetes is a container orchestrator that handles scheduling containers, scaling, rolling updates and self-healing.",
+      "key_points": [
+        "orchestrator",
+        "scheduling containers",
+        "self-healing"
+      ],
+      "gold_pages": [
+        10
+      ],
+      "category": "definition"
+    },
+    {
+      "id": "q17",
+      "language": "en",
+      "question": "What are the three main types of cloud storage?",
+      "answerable": true,
+      "reference_answer": "The three main types are object storage, block storage and file storage.",
+      "key_points": [
+        "object storage",
+        "block storage",
+        "file storage"
+      ],
+      "gold_pages": [
+        11
+      ],
+      "category": "list"
+    },
+    {
+      "id": "q18",
+      "language": "en",
+      "question": "What is the purpose of a content delivery network (CDN)?",
+      "answerable": true,
+      "reference_answer": "A CDN caches copies of static content at edge locations close to users, which reduces latency.",
+      "key_points": [
+        "caches copies of static content",
+        "edge locations close to users",
+        "reduces latency"
+      ],
+      "gold_pages": [
+        12
+      ],
+      "category": "definition"
+    },
+    {
+      "id": "q19",
+      "language": "en",
+      "question": "How does a load balancer work?",
+      "answerable": true,
+      "reference_answer": "A load balancer distributes incoming requests across multiple servers and performs regular health checks to stop sending traffic to failed servers.",
+      "key_points": [
+        "distributes incoming requests across multiple servers",
+        "health checks"
+      ],
+      "gold_pages": [
+        12
+      ],
+      "category": "explanation"
+    },
+    {
+      "id": "q20",
+      "language": "en",
+      "question": "What is the difference between vertical and horizontal scaling?",
+      "answerable": true,
+      "reference_answer": "Vertical scaling means moving to a more powerful machine, while horizontal scaling means adding more instances.",
+      "key_points": [
+        "vertical scaling means moving to a more powerful machine",
+        "horizontal scaling means adding more instances"
+      ],
+      "gold_pages": [
+        13
+      ],
+      "category": "comparison"
+    },
+    {
+      "id": "q21",
+      "language": "en",
+      "question": "How is scalability different from elasticity?",
+      "answerable": true,
+      "reference_answer": "Scalability is the ability to handle a growing amount of work by adding resources, while elasticity is the ability to acquire and release resources automatically as demand changes.",
+      "key_points": [
+        "scalability is the ability to handle a growing amount of work by adding resources",
+        "elasticity is the ability to acquire and release resources automatically"
+      ],
+      "gold_pages": [
+        13
+      ],
+      "category": "comparison"
+    },
+    {
+      "id": "q22",
+      "language": "en",
+      "question": "What is the shared responsibility model?",
+      "answerable": true,
+      "reference_answer": "The provider is responsible for the security of the cloud, while the customer is responsible for security in the cloud.",
+      "key_points": [
+        "provider is responsible for the security of the cloud",
+        "customer is responsible for security in the cloud"
+      ],
+      "gold_pages": [
+        14
+      ],
+      "category": "definition"
+    },
+    {
+      "id": "q23",
+      "language": "en",
+      "question": "What is the principle of least privilege?",
+      "answerable": true,
+      "reference_answer": "Every user or service should receive only the minimum permissions needed to perform its task.",
+      "key_points": [
+        "minimum permissions needed",
+        "every user or service"
+      ],
+      "gold_pages": [
+        14
+      ],
+      "category": "definition"
+    },
+    {
+      "id": "q24",
+      "language": "en",
+      "question": "What does encryption at rest mean?",
+      "answerable": true,
+      "reference_answer": "Encryption at rest protects data stored on disks, databases and backups by keeping it in encrypted form.",
+      "key_points": [
+        "protects data stored on disks, databases and backups",
+        "encrypted form"
+      ],
+      "gold_pages": [
+        15
+      ],
+      "category": "definition"
+    },
+    {
+      "id": "q25",
+      "language": "en",
+      "question": "How much downtime per year does 99.99 percent availability allow?",
+      "answerable": true,
+      "reference_answer": "An availability of 99.99 percent allows about 52.6 minutes of downtime per year.",
+      "key_points": [
+        "52.6 minutes"
+      ],
+      "gold_pages": [
+        16
+      ],
+      "category": "numeric"
+    },
+    {
+      "id": "q26",
+      "language": "en",
+      "question": "What do RPO and RTO mean in disaster recovery?",
+      "answerable": true,
+      "reference_answer": "RPO is the maximum amount of data loss, measured in time, that the business can tolerate; RTO is the maximum time the service can be down before it must be restored.",
+      "key_points": [
+        "recovery point objective is the maximum amount of data loss measured in time",
+        "recovery time objective is the maximum time the service can be down"
+      ],
+      "gold_pages": [
+        16
+      ],
+      "category": "definition"
+    },
+    {
+      "id": "q27",
+      "language": "en",
+      "question": "What are spot instances?",
+      "answerable": true,
+      "reference_answer": "Spot instances use spare provider capacity at deep discounts, but the provider can reclaim them at short notice.",
+      "key_points": [
+        "spare provider capacity",
+        "deep discounts",
+        "reclaim them at short notice"
+      ],
+      "gold_pages": [
+        17
+      ],
+      "category": "definition"
+    },
+    {
+      "id": "q28",
+      "language": "en",
+      "question": "What is a cold start in serverless computing?",
+      "answerable": true,
+      "reference_answer": "A cold start is the extra delay when the platform must create a new execution environment before running a function that has not been used recently.",
+      "key_points": [
+        "extra delay",
+        "new execution environment"
+      ],
+      "gold_pages": [
+        18
+      ],
+      "category": "definition"
+    },
+    {
+      "id": "q29",
+      "language": "en",
+      "question": "What are the six Rs of cloud migration?",
+      "answerable": true,
+      "reference_answer": "The six Rs are rehost, replatform, repurchase, refactor, retire and retain.",
+      "key_points": [
+        "rehost",
+        "replatform",
+        "repurchase",
+        "refactor",
+        "retire",
+        "retain"
+      ],
+      "gold_pages": [
+        19
+      ],
+      "category": "list"
+    },
+    {
+      "id": "q30",
+      "language": "en",
+      "question": "What is vendor lock-in?",
+      "answerable": true,
+      "reference_answer": "Vendor lock-in occurs when an organization is so dependent on one provider's proprietary services that moving to another provider would be costly or technically difficult.",
+      "key_points": [
+        "dependent on one provider's proprietary services",
+        "costly or technically difficult"
+      ],
+      "gold_pages": [
+        20
+      ],
+      "category": "definition"
+    },
+    {
+      "id": "q31",
+      "language": "en",
+      "question": "What is edge computing?",
+      "answerable": true,
+      "reference_answer": "Edge computing processes data close to where it is produced and sends only summaries to the central cloud.",
+      "key_points": [
+        "processing data close to where it is produced"
+      ],
+      "gold_pages": [
+        20
+      ],
+      "category": "definition"
+    },
+    {
+      "id": "t01",
+      "language": "te",
+      "question": "క్లౌడ్ కంప్యూటింగ్ అంటే ఏమిటి?",
+      "answerable": true,
+      "reference_answer": "Cloud computing is a model that gives on-demand network access to a shared pool of configurable computing resources with minimal management effort.",
+      "key_points": [
+        "on-demand network access",
+        "shared pool of configurable computing resources",
+        "minimal management effort"
+      ],
+      "gold_pages": [
+        3
+      ],
+      "category": "definition"
+    },
+    {
+      "id": "t02",
+      "language": "te",
+      "question": "క్లౌడ్ కంప్యూటింగ్ యొక్క ఐదు ముఖ్యమైన లక్షణాలు ఏవి?",
+      "answerable": true,
+      "reference_answer": "The five essential characteristics are on-demand self-service, broad network access, resource pooling, rapid elasticity and measured service.",
+      "key_points": [
+        "on-demand self-service",
+        "broad network access",
+        "resource pooling",
+        "rapid elasticity",
+        "measured service"
+      ],
+      "gold_pages": [
+        4
+      ],
+      "category": "list"
+    },
+    {
+      "id": "t03",
+      "language": "te",
+      "question": "హైపర్‌వైజర్ అంటే ఏమిటి?",
+      "answerable": true,
+      "reference_answer": "A hypervisor is the software layer that creates and runs virtual machines.",
+      "key_points": [
+        "software layer that creates and runs virtual machines",
+        "allocates CPU time, memory and I/O devices"
+      ],
+      "gold_pages": [
+        8
+      ],
+      "category": "definition"
+    },
+    {
+      "id": "t04",
+      "language": "te",
+      "question": "లోడ్ బ్యాలెన్సింగ్ ఎలా పనిచేస్తుంది?",
+      "answerable": true,
+      "reference_answer": "A load balancer distributes incoming requests across multiple servers and performs health checks.",
+      "key_points": [
+        "distributes incoming requests across multiple servers",
+        "health checks"
+      ],
+      "gold_pages": [
+        12
+      ],
+      "category": "explanation"
+    },
+    {
+      "id": "t05",
+      "language": "te",
+      "question": "ప్రైవేట్ క్లౌడ్ మరియు పబ్లిక్ క్లౌడ్ మధ్య తేడా ఏమిటి?",
+      "answerable": true,
+      "reference_answer": "A private cloud is provisioned for exclusive use by a single organization; a public cloud is owned and operated by a cloud provider and shared among many tenants.",
+      "key_points": [
+        "private cloud is provisioned for exclusive use by a single organization",
+        "public cloud is owned and operated by a cloud provider"
+      ],
+      "gold_pages": [
+        7
+      ],
+      "category": "comparison"
+    },
+    {
+      "id": "t06",
+      "language": "te",
+      "question": "IaaS, PaaS, SaaS మధ్య తేడా ఏమిటి?",
+      "answerable": true,
+      "reference_answer": "IaaS provides infrastructure, PaaS provides a platform for deploying code, and SaaS delivers complete applications.",
+      "key_points": [
+        "IaaS provides infrastructure",
+        "PaaS provides a platform for deploying code",
+        "SaaS delivers complete applications"
+      ],
+      "gold_pages": [
+        5,
+        6
+      ],
+      "category": "comparison"
+    },
+    {
+      "id": "t07",
+      "language": "te",
+      "question": "సర్వర్‌లెస్ కంప్యూటింగ్ అంటే ఏమిటి?",
+      "answerable": true,
+      "reference_answer": "Serverless computing lets developers run code without provisioning or managing servers; the most common form is Function as a Service.",
+      "key_points": [
+        "run code without provisioning or managing servers",
+        "Function as a Service"
+      ],
+      "gold_pages": [
+        18
+      ],
+      "category": "definition"
+    },
+    {
+      "id": "t08",
+      "language": "te",
+      "question": "కంటైనర్లు మరియు వర్చువల్ మెషిన్ల మధ్య తేడా ఏమిటి?",
+      "answerable": true,
+      "reference_answer": "Containers share the host kernel and are lightweight; virtual machines provide stronger isolation.",
+      "key_points": [
+        "containers share the host kernel",
+        "containers are lightweight",
+        "virtual machines provide stronger isolation"
+      ],
+      "gold_pages": [
+        10
+      ],
+      "category": "comparison"
+    },
+    {
+      "id": "u01",
+      "language": "en",
+      "question": "What is quantum computing and how do qubits work?",
+      "answerable": false,
+      "reference_answer": "",
+      "key_points": [],
+      "gold_pages": [],
+      "category": "out-of-domain"
+    },
+    {
+      "id": "u02",
+      "language": "en",
+      "question": "Explain how blockchain consensus algorithms such as proof of work operate.",
+      "answerable": false,
+      "reference_answer": "",
+      "key_points": [],
+      "gold_pages": [],
+      "category": "out-of-domain"
+    },
+    {
+      "id": "u03",
+      "language": "en",
+      "question": "What is the current share price of Amazon?",
+      "answerable": false,
+      "reference_answer": "",
+      "key_points": [],
+      "gold_pages": [],
+      "category": "near-domain-hard"
+    },
+    {
+      "id": "u04",
+      "language": "en",
+      "question": "Who won the 2018 FIFA World Cup?",
+      "answerable": false,
+      "reference_answer": "",
+      "key_points": [],
+      "gold_pages": [],
+      "category": "out-of-domain"
+    },
+    {
+      "id": "u05",
+      "language": "en",
+      "question": "How do I configure a Kubernetes ingress controller with NGINX?",
+      "answerable": false,
+      "reference_answer": "",
+      "key_points": [],
+      "gold_pages": [],
+      "category": "near-domain"
+    },
+    {
+      "id": "u06",
+      "language": "en",
+      "question": "What is the monthly price of an AWS EC2 t3.micro instance in the Mumbai region?",
+      "answerable": false,
+      "reference_answer": "",
+      "key_points": [],
+      "gold_pages": [],
+      "category": "near-domain-hard"
+    },
+    {
+      "id": "u07",
+      "language": "en",
+      "question": "Who is the current CEO of Google Cloud?",
+      "answerable": false,
+      "reference_answer": "",
+      "key_points": [],
+      "gold_pages": [],
+      "category": "near-domain-hard"
+    },
+    {
+      "id": "u08",
+      "language": "en",
+      "question": "What was the total revenue of the cloud computing industry in 2023?",
+      "answerable": false,
+      "reference_answer": "",
+      "key_points": [],
+      "gold_pages": [],
+      "category": "near-domain-hard"
+    },
+    {
+      "id": "u09",
+      "language": "en",
+      "question": "Describe the history of cloud computing adoption in Japan.",
+      "answerable": false,
+      "reference_answer": "",
+      "key_points": [],
+      "gold_pages": [],
+      "category": "near-domain-hard"
+    },
+    {
+      "id": "u10",
+      "language": "en",
+      "question": "Which hypervisor does Amazon use on Graviton processors?",
+      "answerable": false,
+      "reference_answer": "",
+      "key_points": [],
+      "gold_pages": [],
+      "category": "near-domain-hard"
+    },
+    {
+      "id": "tu01",
+      "language": "te",
+      "question": "క్వాంటం కంప్యూటింగ్‌లో క్యూబిట్ అంటే ఏమిటి?",
+      "answerable": false,
+      "reference_answer": "",
+      "key_points": [],
+      "gold_pages": [],
+      "category": "out-of-domain"
+    },
+    {
+      "id": "tu02",
+      "language": "te",
+      "question": "బ్లాక్‌చైన్ ఎలా పనిచేస్తుంది?",
+      "answerable": false,
+      "reference_answer": "",
+      "key_points": [],
+      "gold_pages": [],
+      "category": "out-of-domain"
+    },
+    {
+      "id": "tu03",
+      "language": "te",
+      "question": "అమెజాన్ షేర్ ధర ఎంత?",
+      "answerable": false,
+      "reference_answer": "",
+      "key_points": [],
+      "gold_pages": [],
+      "category": "near-domain-hard"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+# secrets - never commit
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.key
+*.pem
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+
+# runtime data (user uploads, indexes, caches, logs, evaluation outputs)
+data/uploads/*
+data/indexes/*
+data/cache/*
+!data/uploads/.gitkeep
+!data/indexes/.gitkeep
+!data/cache/.gitkeep
+logs/*
+!logs/.gitkeep
+results/*
+!results/.gitkeep
+
+# model downloads
+.cache/
+hf-cache/
+*.safetensors
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

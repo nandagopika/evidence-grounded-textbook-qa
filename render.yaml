@@ -1,0 +1,27 @@
+# Render Blueprint: deploys the Streamlit app from the Dockerfile.
+# NOT TESTED by the project author (no Docker/Render access in the build environment) - see docs/DEPLOYMENT.md.
+services:
+  - type: web
+    name: textbook-qa
+    runtime: docker
+    # multilingual-e5-base + PyTorch need roughly 2 GB RAM or more. Render renamed its plan IDs in 2026
+    # (legacy "standard" = 2 GB / 1 CPU, new ID "1c-2g"); pick a >= 2 GB plan in the dashboard if this name is rejected.
+    # A persistent disk is required to keep uploaded books/indexes, and free web services cannot attach one.
+    plan: standard
+    healthCheckPath: /_stcore/health
+    autoDeploy: true
+    envVars:
+      - key: GEMINI_API_KEY
+        sync: false          # you type the value in the Render dashboard; it is never stored in git
+      - key: GEMINI_MODEL
+        value: gemini-3.7-flash,gemini-3.5-flash,gemini-2.5-flash
+      - key: EMBEDDING_BACKEND
+        value: e5            # fail loudly instead of silently using the test embedder in production
+      - key: EMBEDDING_MODEL
+        value: intfloat/multilingual-e5-base
+      - key: DATA_DIR
+        value: /data
+    disk:
+      name: textbook-data
+      mountPath: /data
+      sizeGB: 5

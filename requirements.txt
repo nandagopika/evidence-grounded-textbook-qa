@@ -1,0 +1,16 @@
+# Evidence-Grounded Textbook QA - runtime dependencies (Python 3.12 recommended; 3.10+ should work)
+#
+# CPU-only PyTorch wheels (much smaller than the default CUDA build; no GPU is needed):
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+streamlit>=1.37
+pymupdf>=1.24
+faiss-cpu>=1.8
+sentence-transformers>=3.0
+torch>=2.2
+numpy>=1.26
+pandas>=2.1
+scikit-learn>=1.4
+matplotlib>=3.8
+google-genai>=1.0
+python-dotenv>=1.0

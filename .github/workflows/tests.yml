@@ -1,0 +1,18 @@
+name: tests
+on:
+  push:
+  pull_request:
+jobs:
+  pytest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      # The test-suite is offline (test embedder + scripted LLM), so the heavy torch/sentence-transformers
+      # packages are not needed in CI.
+      - run: pip install streamlit pymupdf faiss-cpu numpy pandas scikit-learn matplotlib google-genai python-dotenv pytest
+      - run: python scripts/check_environment.py || true
+      - run: python -m pytest

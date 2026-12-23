@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Evidence-Grounded Textbook QA</title>
+  <style>
+    :root { --bg:#ffffff; --fg:#16202a; --muted:#5b6b7b; --card:#f4f7fa; --accent:#1f6feb; }
+    @media (prefers-color-scheme: dark) { :root { --bg:#0e1621; --fg:#e8eef4; --muted:#9fb0c0; --card:#16212e; --accent:#58a6ff; } }
+    body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans Telugu", sans-serif; background:var(--bg); color:var(--fg); line-height:1.55; }
+    main { max-width: 860px; margin: 0 auto; padding: 48px 20px; }
+    h1 { font-size: 2rem; margin: 0 0 8px; } .lead { color:var(--muted); font-size:1.1rem; }
+    .grid { display:grid; grid-template-columns: repeat(auto-fit,minmax(240px,1fr)); gap:14px; margin:28px 0; }
+    .card { background:var(--card); border-radius:12px; padding:16px 18px; } .card h3 { margin:0 0 6px; font-size:1rem; }
+    a.btn { display:inline-block; background:var(--accent); color:#fff; padding:12px 22px; border-radius:10px; text-decoration:none; font-weight:600; }
+    #notice { background:var(--card); border-left:4px solid var(--accent); padding:12px 16px; border-radius:8px; margin-top:20px; }
+    footer { margin-top:40px; color:var(--muted); font-size:.9rem; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Evidence-Grounded Textbook Question Answering</h1>
+  <p class="lead">Ask questions about a textbook in English or తెలుగు and get answers with page-level citations, claim-by-claim verification, and a refusal when the book does not contain the answer.</p>
+  <p id="cta"></p>
+  <div id="notice" hidden></div>
+  <div class="grid">
+    <div class="card"><h3>Hybrid retrieval</h3>Dense multilingual-e5 + BM25, fused with Reciprocal Rank Fusion.</div>
+    <div class="card"><h3>Verified answers</h3>Each claim is marked Supported, Partially Supported or Unsupported against the evidence.</div>
+    <div class="card"><h3>Knows when to refuse</h3>Insufficient-evidence detection instead of guessing.</div>
+    <div class="card"><h3>Telugu support</h3>Telugu questions use multilingual dense retrieval and translated keyword search.</div>
+  </div>
+  <footer>This page is only a static front door. The application itself (Python, FAISS, PyTorch) runs on a separate server - see docs/DEPLOYMENT.md.</footer>
+</main>
+<script src="config.js"></script>
+<script>
+  var url = (window.APP_CONFIG && window.APP_CONFIG.appUrl || "").trim();
+  var cta = document.getElementById("cta");
+  if (url) {
+    var a = document.createElement("a");
+    a.className = "btn"; a.href = url; a.textContent = "Open the application"; a.rel = "noopener";
+    cta.appendChild(a);
+  } else {
+    var n = document.getElementById("notice");
+    n.hidden = false;
+    n.textContent = "The application URL is not configured yet. After deploying the backend, set appUrl in config.js and redeploy this page.";
+  }
+</script>
+</body>
+</html>
